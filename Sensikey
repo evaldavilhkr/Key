@@ -1,0 +1,28 @@
+{
+  "is_maintenance": false,
+  "is_update_required": false,
+  "latest_version_code": 1,
+  "whatsapp_link": "https://wa.me/8801717724407",
+  "valid_keys": {
+    "CEO-675434-1": {
+      "is_used": false,
+      "expiry_days": 1,
+      "device_id": ""
+    },
+    "CEO-675434-7": {
+      "is_used": false,
+      "expiry_days": 7,
+      "device_id": ""
+    },
+    "CEO-675434-10": {
+      "is_used": false,
+      "expiry_days": 10,
+      "device_id": ""
+    },
+    "CEO-675434-15": {
+      "is_used": false,
+      "expiry_days": 15,
+      "device_id": ""
+    }
+  }
+}
