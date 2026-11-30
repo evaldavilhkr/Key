@@ -5,24 +5,20 @@
   "whatsapp_link": "https://wa.me/8801717724407",
   "valid_keys": {
     "CEO-675434-1": {
-      "is_used": false,
-      "expiry_days": 1,
-      "device_id": ""
+      "is_active": true,
+      "expires_at": "2026-11-30 17:55"
     },
     "CEO-675434-7": {
-      "is_used": false,
-      "expiry_days": 7,
-      "device_id": ""
+      "is_active": true,
+      "expires_at": "2026-12-01 17:47"
     },
     "CEO-675434-10": {
-      "is_used": false,
-      "expiry_days": 10,
-      "device_id": ""
+      "is_active": true,
+      "expires_at": "2026-12-10 23:59"
     },
     "CEO-675434-15": {
-      "is_used": false,
-      "expiry_days": 15,
-      "device_id": ""
+      "is_active": true,
+      "expires_at": "2026-12-15 23:59"
     }
   }
 }
